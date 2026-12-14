@@ -1,0 +1,5 @@
+3D-модели: BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0.
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+https://creativecommons.org/licenses/by/4.0/
+Получены из https://github.com/ashemag/human-atlas
+Изменения: отобраны и сгруппированы структуры, добавлены цвета и анимация разборки, формат GLB.
